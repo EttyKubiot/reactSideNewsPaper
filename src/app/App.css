@@ -1,0 +1,40 @@
+@font-face {
+  font-family: 'Discovery';
+  src: url('/fonts/Discovery_Fs-Thin.woff2') format('woff2'),
+       url('/fonts/Discovery_Fs-Thin.woff') format('woff');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Discovery';
+  src: url('/fonts/Discovery_Fs-Light.woff2') format('woff2'),
+       url('/fonts/Discovery_Fs-Light.woff') format('woff');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Discovery';
+  src: url('/fonts/Discovery_Fs-Regular.woff2') format('woff2'),
+       url('/fonts/Discovery_Fs-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Discovery';
+  src: url('/fonts/Discovery_Fs-Bold.woff2') format('woff2'),
+       url('/fonts/Discovery_Fs-Bold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+html, body {
+  font-family: 'Discovery', 'Roboto', Arial, sans-serif;
+  direction: rtl;
+}
